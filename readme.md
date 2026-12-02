@@ -35,16 +35,16 @@ With flexible scheduling, content monitoring, refresh limits, and customizable n
 
 AutoPulse is being made available for:
 
-- **Google Chrome:** Coming Soon
-- **Mozilla Firefox:** Coming Soon
-- **Microsoft Edge:** Coming Soon
+- **Google Chrome:** 
+- **Mozilla Firefox:** 
+- **Microsoft Edge:** 
 
 ## Install AutoPulse
 
 Get AutoPulse from your browser's official extension store:
 
 - **Chrome:** Coming Soon
-- **Firefox:** Coming Soon
+- **Firefox:** [Install from Firefox Store](https://addons.mozilla.org/en-GB/firefox/addon/autopulse-auto-refresh-website/)
 - **Edge:** Coming Soon
 
 ## Screenshots
